@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google 批量举报</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="main-layout">
+        <div class="panel panel-left">
+            <h1>Google 批量举报</h1>
+
+            <form id="report-form">
+                <div class="form-group">
+                    <label for="report-url">要举报的网址</label>
+                    <input type="url" id="report-url" class="form-input" placeholder="https://example.com" required>
+                    <span class="form-hint">需要举报的目标网页完整网址</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="category-l1">举报类别</label>
+                    <select id="category-l1" class="form-select" required></select>
+                    <select id="category-l2" class="form-select hidden"></select>
+                    <select id="category-l3" class="form-select hidden"></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-count">举报次数</label>
+                    <input type="number" id="report-count" class="form-input" min="1" max="1000" required>
+                    <span class="form-hint">提交举报的总数量</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-concurrency">并发数量</label>
+                    <input type="number" id="report-concurrency" class="form-input" min="1" max="20" required>
+                    <span class="form-hint">同时执行的浏览器窗口数</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-retry-count">失败重试次数</label>
+                    <input type="number" id="report-retry-count" class="form-input" min="0" max="10" value="3" required>
+                    <span class="form-hint">检测到失败提示后的最多重试次数，0 表示不重试</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-details">其他详细信息（选填）</label>
+                    <textarea id="report-details" class="form-textarea" placeholder="补充描述举报原因..." rows="4"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">开始批量举报</button>
+                    <button type="reset" class="btn btn-secondary">重置</button>
+                </div>
+            </form>
+
+            <div id="result-message" class="result-message hidden"></div>
+        </div>
+
+        <div class="panel panel-right">
+            <h2>任务列表</h2>
+            <div id="task-list" class="task-list">
+                <div class="task-empty">暂无任务</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

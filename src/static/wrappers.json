@@ -1,0 +1,114 @@
+{
+    "safe": {
+        "label": "此网页很安全",
+        "children": null
+    },
+    "unsafe": {
+        "label": "此网页不安全",
+        "children": {
+            "none": {
+                "label": "None",
+                "children": null
+            },
+            "social_engineering": {
+                "label": "社会工程学",
+                "children": {
+                    "none": {
+                        "label": "None",
+                        "children": null
+                    },
+                    "bank_finance_phishing": {
+                        "label": "银行/金融业钓鱼式攻击",
+                        "children": null
+                    },
+                    "crypto_exchange_phishing": {
+                        "label": "加密货币交易所钓鱼式攻击",
+                        "children": null
+                    },
+                    "social_media_phishing": {
+                        "label": "假借社交媒体平台名义实施的钓鱼式攻击",
+                        "children": null
+                    },
+                    "retail_phishing": {
+                        "label": "零售业钓鱼式攻击",
+                        "children": null
+                    },
+                    "email_service_phishing": {
+                        "label": "假借邮件服务提供商名义实施的钓鱼式攻击",
+                        "children": null
+                    },
+                    "entertainment_phishing": {
+                        "label": "娱乐业钓鱼式攻击",
+                        "children": null
+                    },
+                    "government_phishing": {
+                        "label": "假借政府机构名义实施的钓鱼式攻击",
+                        "children": null
+                    },
+                    "other_phishing": {
+                        "label": "其他钓鱼式攻击",
+                        "children": null
+                    },
+                    "package_tracking_scam": {
+                        "label": "假借包裹跟踪服务名义实施的诈骗",
+                        "children": null
+                    },
+                    "support_team_scam": {
+                        "label": "假借支持团队名义实施的诈骗",
+                        "children": null
+                    },
+                    "government_fine_scam": {
+                        "label": "假借政府罚款名义实施的诈骗",
+                        "children": null
+                    },
+                    "fake_prize_scam": {
+                        "label": "虚假奖品/赠品诈骗",
+                        "children": null
+                    },
+                    "other_scam": {
+                        "label": "其他诈骗",
+                        "children": null
+                    }
+                }
+            },
+            "malware": {
+                "label": "恶意软件",
+                "children": {
+                    "none": {
+                        "label": "None",
+                        "children": null
+                    },
+                    "desktop_malware": {
+                        "label": "桌面版恶意软件",
+                        "children": null
+                    },
+                    "mobile_malware": {
+                        "label": "移动版恶意软件",
+                        "children": null
+                    },
+                    "web_malware": {
+                        "label": "Web 版恶意软件",
+                        "children": null
+                    }
+                }
+            },
+            "junk_software": {
+                "label": "垃圾软件",
+                "children": {
+                    "none": {
+                        "label": "None",
+                        "children": null
+                    },
+                    "desktop_junk": {
+                        "label": "桌面版垃圾软件",
+                        "children": null
+                    },
+                    "mobile_junk": {
+                        "label": "移动版垃圾软件",
+                        "children": null
+                    }
+                }
+            }
+        }
+    }
+}
